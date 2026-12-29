@@ -1,0 +1,32 @@
+# Michela Bertaina
+
+> Personal website of Michela Bertaina: Head of Growth & Marketing at Codemotion, community builder, event organiser and international speaker based in the Langhe, Piedmont (Italy). She offers growth and B2B marketing, community and events, AI adoption and workflows, talks and training.
+
+## Pages
+
+- [Michela Bertaina](https://michelabertaina.it/): Michela Bertaina, Head of Growth & Marketing at Codemotion. Growth strategy, B2B marketing, tech communities, events, AI adoption and international talks.
+- [My story](https://michelabertaina.it/about-me/): From the Langhe to European tech stages: the story of Michela Bertaina, growth and marketing leader, community builder and speaker.
+- [Projects & experience](https://michelabertaina.it/projects/): Work and volunteering projects of Michela Bertaina: Codemotion, GrUSP, Google Developer Groups, Women Techmakers and more, with results and references.
+- [Skills](https://michelabertaina.it/skills/): Growth marketing, B2B lead generation, community management, event production, AI adoption and public speaking: the skills of Michela Bertaina.
+- [Training & certifications](https://michelabertaina.it/training/): Courses and certifications of Michela Bertaina in marketing, growth, data, AI, management and personal development, plus her book library.
+- [Mindset](https://michelabertaina.it/mindset/): The principles Michela Bertaina works by: continuous learning, community first, focus, experimentation and kindness.
+- [Wrapped](https://michelabertaina.it/wrapped/): Year in review: talks, events, travels and milestones of Michela Bertaina, year after year.
+- [My passions](https://michelabertaina.it/passions/): Books, travels, wine, music and everything that inspires Michela Bertaina outside work.
+- [Talks & events](https://michelabertaina.it/talk/): International speaker and Master of Ceremonies: NDC, Codemotion, DevFest, Code Europe and more. Explore every talk and event on an interactive globe.
+- [Blog](https://michelabertaina.it/blog/): Articles and videos by Michela Bertaina on tech communities, events, conferences, focus, career and community management.
+- [Community resources](https://michelabertaina.it/community/): Practical resources to build and grow a tech community, from Michela Bertaina.
+- [Engagement resources](https://michelabertaina.it/engagement/): Ideas and tools to engage a community online and offline.
+- [Apps Script resources](https://michelabertaina.it/apps-script/): Google Apps Script snippets and automations for community and event management.
+- [Engagement at events](https://michelabertaina.it/engagement-at-events/): How to engage attendees at conferences and meetups: formats, games and tools.
+- [Winery](https://michelabertaina.it/winery/): Tenuta Bertaina and the Michela BERTAINA wines: two collections from the Langhe, same names, two roads.
+- [Contacts](https://michelabertaina.it/contacts/): Get in touch with Michela Bertaina for talks, workshops, consulting and collaborations.
+
+## Contact
+
+- Email: bertaina.m@gmail.com
+- LinkedIn: https://www.linkedin.com/in/michelabertaina/
+- Sessionize: https://sessionize.com/michela-bertaina/
+
+## Optional
+
+- [Full text of the site](https://michelabertaina.it/llms-full.txt)
